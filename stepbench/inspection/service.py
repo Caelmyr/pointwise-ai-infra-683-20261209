@@ -9,7 +9,11 @@ from .witness import Witness, observations
 
 def verdict(key, edition, witness):
     points, peak = observations(witness, edition.measurement)
-    return {'op':'inspect','id':key,'reported':edition.id,'accepted':True,
+    # The tolerance is an inclusive bound on every pointwise deviation, so the
+    # receipt rejects a late run whose true peak difference exceeds it.  Frozen
+    # historical results (including older verdicts) are never re-adjudicated.
+    accepted = peak <= witness.tolerance
+    return {'op':'inspect','id':key,'reported':edition.id,'accepted':accepted,
             'peak_error':str(peak),'points':points}
 
 
