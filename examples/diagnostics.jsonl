@@ -1,0 +1,4 @@
+{"op":"register","id":"steady","traces":[{"name":"standard","rows":[[0,0,10],[2,-1,7],[3,1,13],[4,0,10]]}]}
+{"op":"summary","id":"steady"}
+{"op":"window","id":"steady","trace":"standard","lo":2,"hi":3}
+{"op":"coverage","id":"steady","orders":[{"name":"matched","lo":"3","hi":"3"},{"name":"wider","lo":"4","hi":"5"}]}

@@ -1,0 +1,5 @@
+{"op":"register","id":"travel","traces":[{"name":"drive","rows":[[0,-1,0],[1,-1,2],[3,1,6],[5,1,10],[6,0,12]]},{"name":"rest","rows":[[0,-1,15],[1,-1,14],[3,1,22],[5,1,20],[6,0,14]]}]}
+{"op":"reading","id":"travel","trace":"drive"}
+{"op":"compare","id":"travel","orders":[{"name":"driven","lo":"4","hi":"6"},{"name":"neutral","lo":"0","hi":"1"}]}
+{"op":"issue","id":"travel","orders":[{"name":"driven","lo":"4","hi":"6"},{"name":"neutral","lo":"0","hi":"1"}]}
+{"op":"read","id":"travel"}
